@@ -33,9 +33,9 @@ I stepped into the internals of computer systems, hardware architectures and the
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,c,cs,js,php,html,css" alt="Python, C, C#, JavaScript, PHP, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=py,cs,js,php,html,css" alt="Python,C#, JavaScript, PHP, HTML, CSS" />
 <br/>
-<img src="https://skillicons.dev/icons?i=mysql,bash,git,github,linux,ubuntu,debian,vscode" alt="MySQL, Bash, Git, GitHub, Linux, Ubuntu, Debian, VS Code" />
+<img src="https://skillicons.dev/icons?i=mysql,bash,git,github,linux,ubuntu,debian,cachy,vscode" alt="MySQL, Bash, Git, GitHub, Linux, Ubuntu, Debian,Cachy, VS Code" />
 <br/>
 <img src="https://skillicons.dev/icons?i=arduino,cmake,ros,raspberrypi,wasm,ps" alt="Arduino, CMake, ROS, Raspberry Pi, WebAssembly, Photoshop" />
 
